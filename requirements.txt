@@ -1,0 +1,10 @@
+flet==1.1.4
+SQLAlchemy>=2.0,<3.0
+PyMySQL>=1.1,<2.0
+cryptography>=42.0
+bcrypt>=4.1
+Pillow>=10.0
+opencv-python>=4.9
+reportlab>=4.1
+python-dotenv>=1.0
+pytest>=8.0
